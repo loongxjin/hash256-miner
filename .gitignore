@@ -1,0 +1,8 @@
+# Environment — contains private key, never commit
+.env
+
+# Build output
+target/
+
+# macOS
+.DS_Store
